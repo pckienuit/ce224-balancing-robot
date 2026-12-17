@@ -1,0 +1,11 @@
+build/
+.pio/
+__pycache__/
+*.pyc
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+.DS_Store

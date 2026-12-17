@@ -1,0 +1,115 @@
+{
+  "mesh_tests": [
+    {
+      "name": "plate_140x130",
+      "watertight": true,
+      "connected_parts": 1,
+      "dimensions_mm": [
+        140.0,
+        130.0,
+        3.0
+      ],
+      "volume_mm3": 49699.18894030288
+    },
+    {
+      "name": "motor_bracket",
+      "watertight": true,
+      "connected_parts": 1,
+      "dimensions_mm": [
+        34.0,
+        26.0,
+        34.0
+      ],
+      "volume_mm3": 7879.971992406725
+    },
+    {
+      "name": "drv_left",
+      "watertight": true,
+      "connected_parts": 1,
+      "dimensions_mm": [
+        31.0,
+        27.0,
+        16.0
+      ],
+      "volume_mm3": 3002.9829868107613
+    },
+    {
+      "name": "drv_right",
+      "watertight": true,
+      "connected_parts": 1,
+      "dimensions_mm": [
+        31.0,
+        27.0,
+        16.0
+      ],
+      "volume_mm3": 3002.9829868107613
+    },
+    {
+      "name": "buck",
+      "watertight": true,
+      "connected_parts": 1,
+      "dimensions_mm": [
+        51.0,
+        30.0,
+        16.0
+      ],
+      "volume_mm3": 4696.48300808511
+    },
+    {
+      "name": "battery_cradle",
+      "watertight": true,
+      "connected_parts": 1,
+      "dimensions_mm": [
+        73.0,
+        88.0,
+        16.0
+      ],
+      "volume_mm3": 17964.483057244273
+    },
+    {
+      "name": "bms",
+      "watertight": true,
+      "connected_parts": 1,
+      "dimensions_mm": [
+        50.0,
+        68.0,
+        16.0
+      ],
+      "volume_mm3": 10716.482979259003
+    },
+    {
+      "name": "stm32f407",
+      "watertight": true,
+      "connected_parts": 1,
+      "dimensions_mm": [
+        74.0,
+        105.0,
+        16.0
+      ],
+      "volume_mm3": 21676.48309752019
+    },
+    {
+      "name": "esp32",
+      "watertight": true,
+      "connected_parts": 1,
+      "dimensions_mm": [
+        36.0,
+        60.0,
+        16.0
+      ],
+      "volume_mm3": 7756.483086070526
+    },
+    {
+      "name": "imu",
+      "watertight": true,
+      "connected_parts": 1,
+      "dimensions_mm": [
+        33.0,
+        28.0,
+        16.0
+      ],
+      "volume_mm3": 3364.084633966357
+    }
+  ],
+  "intersections": []
+}
